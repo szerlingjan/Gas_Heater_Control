@@ -22,6 +22,8 @@ All rules pass. The first run found one problem: after a long sensor fault, the 
 
 The tables below show run 2.
 
+Run 2 was repeated on the development Mac with PlatformIO (`pio test -e native`) on the same day: 20 of 20 passed.
+
 ## Results by rule
 
 | Rule | Tests | Passed | Result |
@@ -103,7 +105,6 @@ The last two were missed by the first version of the tests, so `R4_every_change_
 ## Not tested
 
 - **Real hardware:** see [hardware.md](hardware.md).
-- **PlatformIO:** the test file was built directly with GCC, because PlatformIO could not download its packages where the tests ran. `pio test -e native` still has to be run on the development computer.
 - **ESP32 firmware build:** not checked.
 - **Invalid targets:** the function does not check `target`. If it were `NAN` while heating, only the 25 °C limit or a sensor fault would turn heating off. The button code should keep the target within a sensible range.
 - **R6 in the real program:** it depends on `main.cpp` starting with `{ IDLE, 0 }`, and `main.cpp` is not written yet.
