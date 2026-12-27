@@ -1,18 +1,20 @@
 #include <Arduino.h>
+#include "config.h"
+#include "heating.h"
+#include "relay.h"
+#include "sensor.h"
+#include "buttons.h"
 
-// put function declarations here:
-int myFunction(int, int);
+static heating_t heating = { IDLE, 0 };
+static float     target  = DEFAULT_TARGET_C;
 
-void setup() {
-  // put your setup code here, to run once:
-  int result = myFunction(2, 3);
+void setup()
+{
+    // TODO: start Serial, then call each _init()
 }
 
-void loop() {
-  // put your main code here, to run repeatedly:
-}
-
-// put function definitions here:
-int myFunction(int x, int y) {
-  return x + y;
+void loop()
+{
+    // TODO: read buttons, read sensor,
+    //       call heating_update(), set the relay
 }

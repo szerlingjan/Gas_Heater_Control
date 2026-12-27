@@ -14,5 +14,15 @@ bool heating_update(heating_t *h, float temp, float target, uint32_t now_ms)
         h->state = IDLE;
         return false;
     }
-    return false;
+    if((h->state == IDLE) && (temp < (target - 0.3))){
+        h->state = HEATING;
+    }
+    if((h->state == HEATING) && (temp>(target + 0.3))){
+        h->state = IDLE;
+    }
+    if(h->state == HEATING){
+        return true;
+    }else{
+        return false;
+    }
 }
