@@ -97,7 +97,7 @@ pio device monitor             # show the serial output
 
 ## Roadmap
 
-- [ ] Control logic and tests
+- [x] Control logic and tests
 - [ ] Temperature sensor
 - [ ] Relay, tested with an LED in place of the boiler
 - [ ] Buttons
@@ -106,6 +106,15 @@ pio device monitor             # show the serial output
 - [ ] Installation next to the existing thermostat
 - [ ] Wi-Fi logging
 - [ ] Before and after comparison: temperature swing and burner starts
+
+## Use of AI
+
+I used Claude (Anthropic) as a tutor and reviewer.
+
+- **Written by me:** the control logic in `lib/heating/heating.c`, with guidance and code reviews from Claude.
+- **Written by Claude:** the automated tests, the test reports, the first version of this README, and the file templates, including `heating.h`.
+
+The tests found one bug in my logic (rule R7), which I then fixed.
 
 ## Author
 
