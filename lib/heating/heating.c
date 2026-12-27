@@ -21,6 +21,7 @@ bool heating_update(heating_t *h, float temp, float target, uint32_t now_ms)
     if (h->state == FAULT)
     {
         h->state = IDLE; // h->state points at state stored in h
+        return false;
     }
     if (temp > MAX_TEMP_HEAT)
     {
