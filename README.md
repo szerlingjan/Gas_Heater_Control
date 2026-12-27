@@ -14,12 +14,12 @@ Each rule gets at least one automated test.
 
 | # | Rule | Tested |
 |---|---|---|
-| R1 | Heating turns off immediately if the sensor reading is invalid (`NAN`) or outside 0–40 °C. | [ ] |
-| R3 | Heating turns off immediately if the room is above 25 °C. | [ ] |
-| R4 | Normal on/off changes are at least 5 minutes apart. | [ ] |
-| R5 | R1–R3 ignore the 5-minute wait when turning off. Turning back on always respects it. | [ ] |
-| R6 | After a restart, heating stays off for at least 5 minutes. | [ ] |
-| R7 | After a sensor fault clears, the controller returns to `IDLE`, not straight to `HEATING`. | [ ] |
+| R1 | Heating turns off immediately if the sensor reading is invalid (`NAN`) or outside 0–40 °C. | [x] |
+| R3 | Heating turns off immediately if the room is above 25 °C. | [x] |
+| R4 | Normal on/off changes are at least 5 minutes apart. | [x] |
+| R5 | R1–R3 ignore the 5-minute wait when turning off. Turning back on always respects it. | [x] |
+| R6 | After a restart, heating stays off for at least 5 minutes. | [x] |
+| R7 | After a sensor fault clears, the controller returns to `IDLE`, not straight to `HEATING`. | [x] |
 
 These rules depend on the hardware and are checked by hand:
 
