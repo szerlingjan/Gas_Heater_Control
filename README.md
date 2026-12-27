@@ -15,7 +15,6 @@ Each rule gets at least one automated test.
 | # | Rule | Tested |
 |---|---|---|
 | R1 | Heating turns off immediately if the sensor reading is invalid (`NAN`) or outside 0–40 °C. | [ ] |
-| R2 | Heating turns off immediately if there has been no new reading for more than 2 minutes. | [ ] |
 | R3 | Heating turns off immediately if the room is above 25 °C. | [ ] |
 | R4 | Normal on/off changes are at least 5 minutes apart. | [ ] |
 | R5 | R1–R3 ignore the 5-minute wait when turning off. Turning back on always respects it. | [ ] |

@@ -14,8 +14,7 @@ typedef struct {
 } heating_t;
 
 // Returns true if the boiler should be on
-bool heating_update(heating_t *h, float temp, float target,
-                    uint32_t sensor_age_ms, uint32_t now_ms);
+bool heating_update(heating_t *h, float temp, float target, uint32_t now_ms);
 
 #ifdef __cplusplus
 }
